@@ -10,7 +10,7 @@ interface ImporterInterface
     public function import(DataProviderInterface $dataProvider);
 }
 ```
-* Implement a DataProviderFactory wich creates and configures the DataProvider
+* Implement a DataProviderFactory wich creates and configures the DataProvider. The validation of parameters for the DataProvider i.e. file encoding for csv files could be done here.
 * To run an import the steps would be
   1. create an instance of the DataProviderFactory
   2. create an instance of the Importer
