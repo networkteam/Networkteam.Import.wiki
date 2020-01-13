@@ -1,7 +1,7 @@
 # Thoughts
 
 * do not set DataProvider and ImportResult within constructor of importer
-* An importer instance gets its DataProvider via parameter of import method and therefore can be singelton
+* An importer instance gets its DataProvider via parameter of import method 
 * When import method is called the first thing do do is creating ImportResult. 
 * Implement ImporterInterface 
 ```
